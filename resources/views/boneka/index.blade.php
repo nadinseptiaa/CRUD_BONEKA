@@ -5,23 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CRUD-BONEKA</title>
     <style>
-        * { margin: 15; padding: 30; box-sizing: border-box;
-        }
-        body {
-            font-family: Arial, sans-serif;
-            background: #f4f4f4;
-            padding: 20px;
-        }
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            background: white;
-            padding: 20px;
-            border-radius: 5px;
-        }
-        h1 {
-            margin-bottom: 24px;
-        }
+        * { margin: 15; padding: 30; box-sizing: border-box;}
+        body {font-family: Arial, sans-serif;background: #f4f4f4;padding: 20px;}
+        .container {max-width: 1200px;margin: 0 auto;background: white;padding: 20px;border-radius: 5px;}
+        h1 {margin-bottom: 24px;}
         .btn {
             display: inline-block;
             padding: 8px 15px;
